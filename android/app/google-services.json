@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "557928873046",
+    "project_id": "app-banco-los-andes",
+    "storage_bucket": "app-banco-los-andes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557928873046:android:2d85bd9e24881dac440ff7",
+        "android_client_info": {
+          "package_name": "com.losandes.bancamovil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD22uN9tnwwEkBBYK8UUBHAPCBgb4DqRs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557928873046:android:cf5584159e36132b440ff7",
+        "android_client_info": {
+          "package_name": "com.losandes.bancamovil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD22uN9tnwwEkBBYK8UUBHAPCBgb4DqRs0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
